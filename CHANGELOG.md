@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [0.80.0] - 2026-12-03
+
 - Update `rubocop-capybara` to 3.1
 - Update `rubocop-rspec` to 3.11
 - Update `rubocop` to 1.93
@@ -383,7 +385,8 @@
 
 - Initial release
 
-[unreleased]: https://github.com/rickselby/rubocop-rickselby/compare/v0.79.0...HEAD
+[unreleased]: https://github.com/rickselby/rubocop-rickselby/compare/v0.80.0...HEAD
+[0.80.0]: https://github.com/rickselby/rubocop-rickselby/compare/v0.79.0...v0.80.0
 [0.79.0]: https://github.com/rickselby/rubocop-rickselby/compare/v0.78.0...v0.79.0
 [0.78.0]: https://github.com/rickselby/rubocop-rickselby/compare/v0.77.0...v0.78.0
 [0.77.0]: https://github.com/rickselby/rubocop-rickselby/compare/v0.76.0...v0.77.0
