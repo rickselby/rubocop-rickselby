@@ -37,7 +37,8 @@ jobs:
       - name: Check out Dependabot branch
         uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.ref }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
 
       - name: Fix requirements, release notes, and Gemfile.lock
         id: fix_requirements

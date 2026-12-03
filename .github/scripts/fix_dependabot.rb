@@ -169,7 +169,7 @@ module DependabotFix
       changes.each do |path, content|
         File.write(path, content) if path.end_with?(".gemspec")
       end
-      raise "Failed to regenerate Gemfile.lock" unless system("bundle", "lock")
+      raise "Failed to regenerate Gemfile.lock" unless system({ "GH_TOKEN" => nil }, "bundle", "lock")
 
       changes["Gemfile.lock"] = File.read("Gemfile.lock")
     end
