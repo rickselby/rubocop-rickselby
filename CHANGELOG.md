@@ -2,6 +2,7 @@
 
 - Update `rubocop-capybara` to 3.1
 - Update `rubocop-rspec` to 3.11
+- Update `rubocop` to 1.93
 
 ## [0.79.0] - 2026-10-18
 
