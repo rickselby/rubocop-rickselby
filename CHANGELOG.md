@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+- Update `rubocop-rspec_rails` to 2.34
+
 ## [0.80.0] - 2026-12-03
 
 - Update `rubocop-capybara` to 3.1
